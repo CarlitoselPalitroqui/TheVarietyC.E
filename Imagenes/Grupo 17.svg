@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48.896" height="42" viewBox="0 0 48.896 42">
+  <g id="Grupo_17" data-name="Grupo 17" transform="translate(-1741.104 -63)">
+    <g id="shopping-cart" transform="translate(1741.104 64.097)">
+      <circle id="Elipse_2" data-name="Elipse 2" cx="1" cy="1" r="1" transform="translate(13.213 37.903)" fill="none" stroke="#109ed5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <circle id="Elipse_3" data-name="Elipse 3" cx="1" cy="1" r="1" transform="translate(33.896 37.903)" fill="none" stroke="#109ed5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Trazado_1" data-name="Trazado 1" d="M1,1H7.708L12.2,30.371c.317,2.084,1.73,3.572,3.354,3.532h16.3c1.624.041,3.038-1.447,3.354-3.532l2.683-18.4H9.385" transform="translate(0 0)" fill="none" stroke="#109ed5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+    <circle id="Elipse_10" data-name="Elipse 10" cx="8.5" cy="8.5" r="8.5" transform="translate(1773 63)" fill="#fb0000"/>
+    <text id="_1" data-name="1" transform="translate(1782 76)" fill="#fff" font-size="12" font-family="SegoeUI, Segoe UI"><tspan x="-3.234" y="0">1</tspan></text>
+  </g>
+</svg>

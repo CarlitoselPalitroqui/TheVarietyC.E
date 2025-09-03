@@ -1,0 +1,293 @@
+body {
+background-image: url('Fondoinicio.png');
+background-attachment: fixed;
+background-size: cover;
+background-position: center;
+}
+
+.fondo {
+position: fixed;
+top: 0%;
+left: 0%;
+width: 100%;
+height: 100%;
+z-index: -2;
+
+}
+
+.overlay{
+    position: fixed;
+    background-color: #e8ceb0bc;
+    top: 0%;
+    left: 0%;
+    z-index: -1;
+   width: 100vw;
+height: 100vh;  
+}
+
+.overlay {
+  pointer-events: none;
+}
+
+
+
+
+
+
+
+/*encabezado*/
+
+.navbar-custom{
+    background-color: #e8ceb0;
+    border-bottom: 2px solid #e8ceb0;
+}
+.navbar-brand{
+    font-family: 'Segoe UI';
+    font-size: 28px;
+    font-style: italic;
+    color: #2c2c2c;
+    margin-top: 55px;
+    margin-left: 130px;
+    height: 100px;
+    
+}
+.navbar-nav .nav-link{
+    color: #2c2c2c;
+    font-size: 15px;
+    margin-left: 15px;
+    margin-right: 15px;   
+}
+.navbar-nav{
+    margin-top: 10px;
+    margin-left: 140px;
+}
+.navbar-nav .nav-link:hover{
+    color: #109ED5;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI';   
+}
+.contenedor-busqueda{
+    position:relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: left;   
+    flex-wrap: nowrap;  
+   
+}
+.formato-control {
+  width: 490px;
+  padding: 10px 40px 10px 15px;
+  border-radius: 25px;
+  border: 0;
+  outline: none;
+  margin: 0;
+  display: inline-block;
+  -webkit-text-fill-color: rgba(0, 0, 0, 0.753);    
+  margin-top: 50px;
+}
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+button{
+  position: relative;
+  right: 10px;
+  background-color: #109ED5 !important;
+  width: 44px;
+  height: 44px;
+  border: none;
+   border-radius: 25px !important;
+  color: #e8ceb0 !important; 
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  margin-top: 50px !important;
+  margin-left: -34px !important;
+
+
+}
+.profile-container {
+  position:static; 
+  margin-top: 350x;       
+  margin-left: 20px;      
+  
+  width: 50px;
+  height: 50    px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #ffffff;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+  z-index: 1000; 
+  
+}
+
+.profile-container:hover {
+  box-shadow: 0 0 15px #109ED5;
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+
+}
+ .carrito_compras{
+margin-top: 50px;
+margin-left: 10px;
+ }
+  
+ 
+
+
+
+/*contenido*/
+
+
+.banner1{
+    max-width: 1100px !important;
+    height: 600px !important;
+    display: block;
+    margin-left: 125px;
+    border-radius: 20px !important;
+    object-fit: cover;
+    padding-bottom: 0%;
+    }
+
+
+.banner2{
+    max-width: 1100px;
+    height: 600px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;  
+    object-fit: cover;
+}
+
+
+.texto_promocional{
+text-align: center;
+margin-top: 50px;
+font-size: 30px;
+font-weight: bold;
+line-height: 1.2;
+margin-bottom: 20px;
+color: rgba(90, 79, 72, 0.76);
+}
+
+
+
+
+
+/*tienda*/
+
+.ContenedorProductos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centra horizontalmente los items */
+    gap: 30px;                /* Espacio entre productos */
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    z-index: 2;
+    position: relative;
+}
+
+.producto {
+    border-radius: 30px;
+    padding: 20px;
+    overflow: hidden;
+    background: #ffffff6d;
+}
+
+.producto img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.InformacionProducto {
+    padding: 5px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.InformacionProducto h2{
+    margin: 0 auto;
+}
+
+.precio {
+    font-size: 18px;
+    font-weight: 900;
+    margin: 0 auto;
+}
+
+
+
+
+/*pie de pagina*/
+
+.mi-footer{
+  background-color: #7070705b;
+  border-color: #707070;
+  margin-top: 50px;
+  font-family: 'Segoe UI';
+}
+
+.Redessociales-iconos{
+  display: inline-block;
+  margin: 0 10px;
+  border-color: #e8ceb0;
+  margin-right: 15px;
+  margin-top: 10px;
+  
+}
+
+.logo-cuadrado{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 100%;
+}
+
+.text-uppercase{
+font-size: 15px !important;
+}
+
+.text-uppercase{
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.text-nombredepagina{
+  margin-top: 20px;
+}
+
+
+
+/*pagina contacto*/
+
+.mapa-contenedor{
+
+width: 70%; 
+height: 300%; 
+margin-left: 800px; 
+
+}
+
+.boton-enviar img{
+  transform: rotate(45deg);
+}
+

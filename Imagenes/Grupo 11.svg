@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84.87" height="80.605" viewBox="0 0 84.87 80.605">
+  <g id="Grupo_11" data-name="Grupo 11" transform="translate(-139.078 -45.671)">
+    <ellipse id="Elipse_6" data-name="Elipse 6" cx="41.751" cy="39.58" rx="41.751" ry="39.58" transform="matrix(1, 0.017, -0.017, 1, 140.459, 45.671)" fill="#fefefe"/>
+    <g id="user" transform="translate(156.536 68)">
+      <path id="Trazado_4" data-name="Trazado 4" d="M45.954,30.733V25.489A10.489,10.489,0,0,0,35.466,15H14.489A10.489,10.489,0,0,0,4,25.489v5.244" transform="translate(0 19.466)" fill="none" stroke="#e8ceb0" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+      <circle id="Elipse_7" data-name="Elipse 7" cx="10.515" cy="10.515" r="10.515" transform="translate(14.515 3)" fill="none" stroke="#e8ceb0" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
