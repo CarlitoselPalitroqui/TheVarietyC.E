@@ -3,6 +3,7 @@ background-image: url('Fondoinicio.png');
 background-attachment: fixed;
 background-size: cover;
 background-position: center;
+font-family: 'Segoe UI';
 }
 
 .fondo {
@@ -233,6 +234,40 @@ color: rgba(90, 79, 72, 0.76);
     font-weight: 900;
     margin: 0 auto;
 }
+
+
+
+
+
+
+
+/*blog*/
+
+.imagenes_blog_destacado{
+  border-radius: 20px;
+}
+
+.imagenes_blog{
+max-width: 550px ;
+height: 200px;
+padding: 0%;
+border-radius: 20px;
+display: block;
+
+}
+.imagenes_blog3{
+  max-width: 640px;
+  height: 295px;
+  padding: 0%;
+  border-radius: 20px;
+}
+.post-card {
+  background-color: #e8ceb07d !important; 
+  border-radius: 20px !important; 
+  border: none !important; 
+}
+
+
 
 
 
