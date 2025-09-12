@@ -39,8 +39,8 @@ height: 100vh;
 /*encabezado*/
 
 .navbar-custom{
-    background-color: #e8ceb0;
-    border-bottom: 2px solid #e8ceb0;
+    background-color: #e8ceb0e6;
+    border-bottom: 2px solid #e8ceb0e6;
 }
 .navbar-brand{
     font-family: 'Segoe UI';
@@ -270,12 +270,26 @@ display: block;
 
 
 
+/*pagina contacto*/
+
+.mapa-contenedor{
+
+width: 70%; 
+height: 300%; 
+margin-left: 800px; 
+
+}
+
+.boton-enviar img{
+  transform: rotate(45deg);
+}
+
 
 
 /*pie de pagina*/
 
 .mi-footer{
-  background-color: #7070705b;
+  background-color: #70707070;
   border-color: #707070;
   margin-top: 50px;
   font-family: 'Segoe UI';
@@ -291,11 +305,13 @@ display: block;
 }
 
 .logo-cuadrado{
-  width: 200px;
-  height: 200px;
+  width: 350px;
+  height: 250px;
   object-fit: cover;
   border-radius: 8px;
   margin-right: 100%;
+  margin: 0%;
+  margin-top: 11%; 
 }
 
 .text-uppercase{
@@ -303,26 +319,12 @@ font-size: 15px !important;
 }
 
 .text-uppercase{
-  margin-top: 20px;
-  margin-left: 20px;
+  margin-top: 11%;
+  margin-left: 25px;
 }
 .text-nombredepagina{
   margin-top: 20px;
 }
 
 
-
-/*pagina contacto*/
-
-.mapa-contenedor{
-
-width: 70%; 
-height: 300%; 
-margin-left: 800px; 
-
-}
-
-.boton-enviar img{
-  transform: rotate(45deg);
-}
 
